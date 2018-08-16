@@ -1,7 +1,7 @@
 Welcome to the tracker-server wiki!
 
 ## API
-    The api directory contains the code which will be used by web client and desktop client. Each file represent a single end point. This can change in future but currently this is the best way to work with the project at a fast pace. Each file must include a file called connection.php which will create a mysql session + add some common functions which can help in apis.
+The api directory contains the code which will be used by web client and desktop client. Each file represent a single end point. This can change in future but currently this is the best way to work with the project at a fast pace. Each file must include a file called connection.php which will create a mysql session + add some common functions which can help in apis.
 
 ## Front End
 The web client is a vuejs application.
