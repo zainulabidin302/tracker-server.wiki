@@ -1,5 +1,10 @@
-Welcome to the tracker-server wiki!
 
+
+# Overview
+## Table of Content
+* Introduction
+* [Proposed working of Desktop Client](https://github.com/zainulabidin302/tracker-server/wiki/Proposed-working-of-Desktop-Client-Application)
+## Introduction
 ## API
 The api directory contains the code which will be used by web client and desktop client. Each file represent a single end point. This can change in future but currently this is the best way to work with the project at a fast pace. Each file must include a file called connection.php which will create a mysql session + add some common functions which can help in apis.
 
