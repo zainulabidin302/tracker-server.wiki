@@ -11,10 +11,11 @@ Welcome to the tracker-server wiki!
     * User can view him used applications, activity, screenshot timeline and so on.
 
 ## Desktop App
-    * Developers or Users will need to install the application on their client. (Windows Currently)
-    * Developer will need to click on start button to start tracking.
-    * When he finishes working, he will click End to stop his session.
-    * The application will periodically update the server on client's progress.
-    * Currently the desktop app should check every minute and update new data to server if the user has
+    The following shows the proposed working for desktop application. 
+     * Developers or Users will need to install the application on their client. (Windows Currently)
+     * Developer will need to click on start button to start tracking.
+     * When he finishes working, he will click End to stop his session.
+     * The application will periodically update the server on client's progress.
+     * Currently the desktop app should check every minute and update new data to server if the user has
       started tracking.
       
